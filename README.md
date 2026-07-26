@@ -44,13 +44,19 @@ This keeps the interaction scoped to the shop's real catalog and ordering flow i
 - Built with the help of Claude (Anthropic) for design, layout, and chatbot logic
 
 ## Screenshots
+![Homepage](Screenshot_2026-07-25-21-15-06-764_com.android.chrome.jpg)
 
-1. Homepage / Hero section
-2. Product catalog with category filter
-3. AI chatbot in action
 
-(Add screenshots by uploading images to this repo and inserting them here.)
 
+
+![Product Catalog](Screenshot_2026-07-25-21-15-17-989_com.android.chrome.jpg)
+
+
+
+
+![Product Detail](Screenshot_2026-07-25-21-15-24-241_com.android.chrome.jpg)
+
+a
 ## How to run the project
 
 This is a static single-file website — no build step or server required.
